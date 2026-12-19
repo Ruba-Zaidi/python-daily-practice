@@ -1,0 +1,8 @@
+# Python Daily Practice
+
+Daily Python practice by Ruba Zaidi for interview readiness and AI foundations.
+Each day covers one concept with 3-4 small codes, starting with OOP basics
+and building toward core revision, intermediate Python, and AI/ML topics.
+
+## Progress
+- Day 01: OOP basics - class, object, __init__, self, methods
