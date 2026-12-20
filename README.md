@@ -6,3 +6,4 @@ and building toward core revision, intermediate Python, and AI/ML topics.
 
 ## Progress
 - Day 01: OOP basics - class, object, __init__, self, methods
+- Day 02: OOP - class variables vs instance variables
