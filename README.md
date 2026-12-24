@@ -10,3 +10,4 @@ and building toward core revision, intermediate Python, and AI/ML topics.
 - Day 03: OOP - instance, class and static methods
 - Day 04: OOP - inheritance basics and method overriding
 - Day 05: OOP - encapsulation basics
+- Day 06: OOP - polymorphism basics
